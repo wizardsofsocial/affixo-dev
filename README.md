@@ -10,6 +10,12 @@ friends) doing the install unattended.
 npx skills add wizardsofsocial/affixo-dev
 ```
 
+Or add it as a Claude Code plugin marketplace:
+
+```bash
+/plugin marketplace add wizardsofsocial/affixo-dev
+```
+
 Then ask your agent to install Affixo tracking. It loads the skill and works
 from there.
 
@@ -23,11 +29,12 @@ is the shortest path.
 | Skill | What it covers |
 | --- | --- |
 | [`affixo-install-tracking`](skills/affixo-install-tracking/SKILL.md) | The tracking script, the signup and sale events, per-checkout-surface attribution, and how to verify the install actually fired. |
+| [`affixo-mcp`](skills/affixo-mcp/SKILL.md) | Connecting the Affixo MCP connector, reading a program, and setting commission rules — including why no tool can move money. |
 
 Per-checkout-surface detail lives in
 [`references/`](skills/affixo-install-tracking/references): server-created
 Checkout Sessions, Payment Links, Buy Buttons, Pricing Tables, and GoHighLevel
-funnels.
+funnels, plus Google Tag Manager for sites where you cannot edit the HTML.
 
 ## The two things that go wrong
 

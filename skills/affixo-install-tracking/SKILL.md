@@ -102,6 +102,7 @@ Read the file for the merchant's checkout surface and apply only that one:
 | `<stripe-buy-button>` embed | [buy-button.md](references/buy-button.md) |
 | `<stripe-pricing-table>` embed | [pricing-table.md](references/pricing-table.md) |
 | GoHighLevel funnel or order form | [gohighlevel.md](references/gohighlevel.md) |
+| No HTML access — installing via GTM | [google-tag-manager.md](references/google-tag-manager.md) |
 | Not sure | Inspect the code first; if still unclear, **ask** |
 
 The visitor id comes from `window.Affixo?.getVisitorId()` and only exists on the
